@@ -1,4 +1,5 @@
 # Eclipse project files
+.idea
 /.settings/
 /.buildpath
 /.project
