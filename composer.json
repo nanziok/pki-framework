@@ -1,5 +1,5 @@
 {
-    "name": "spomky-labs/pki-framework",
+    "name": "nanziok/pki-framework",
     "description": "A PHP framework for managing Public Key Infrastructures. It comprises X.509 public key certificates, attribute certificates, certification requests and certification path validation.",
     "homepage": "https://github.com/spomky-labs/pki-framework",
     "license": "MIT",
